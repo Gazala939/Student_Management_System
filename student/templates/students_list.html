@@ -1,11 +1,28 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
 <h1>All Students</h1>
 
-<table border="1">
+<table border='1'>
 
 <tr>
     <th>Name</th>
     <th>Age</th>
     <th>Course</th>
+    <th>Update</th>
+    <th>Delete</th>
 </tr>
 
 {% for student in students %}
@@ -14,18 +31,27 @@
     <td>{{ student.name }}</td>
     <td>{{ student.age }}</td>
     <td>{{ student.course }}</td>
+
+    <td>
+        <a href="/update/{{student.id}}/"
+           class="update-btn">
+           Update
+        </a>
+    </td>
+
+    <td>
+        <a href="/delete/{{student.id}}/"
+           class="delete-btn">
+           Delete
+        </a>
+    </td>
 </tr>
-
-<td>
-    <a href="/update/{{ student.id }}/">
-        Update
-    </a>
-</td>
-
-<td>
-    <a href='/delete/{{student.id}}/'> Delete</a>
-</td>
 
 {% endfor %}
 
 </table>
+
+</div>
+
+</body>
+</html>
