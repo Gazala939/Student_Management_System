@@ -15,12 +15,26 @@ body{
 h1{
     text-align: center;
 }
+form{
 
+    /* background-color: white;
+    text-align: center;
+    justify-content: center;
+    width:100%; */
+    width: 30%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
 input{
-    width: 100%;
+    width: 200px;
     padding: 10px;
     margin-top: 5px;
     margin-bottom: 15px;
+    border-radius: 10px;
+    
+ 
 }
 
 button{
