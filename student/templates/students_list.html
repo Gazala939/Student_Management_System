@@ -1,0 +1,31 @@
+<h1>All Students</h1>
+
+<table border="1">
+
+<tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Course</th>
+</tr>
+
+{% for student in students %}
+
+<tr>
+    <td>{{ student.name }}</td>
+    <td>{{ student.age }}</td>
+    <td>{{ student.course }}</td>
+</tr>
+
+<td>
+    <a href="/update/{{ student.id }}/">
+        Update
+    </a>
+</td>
+
+<td>
+    <a href='/delete/{{student.id}}/'> Delete</a>
+</td>
+
+{% endfor %}
+
+</table>
